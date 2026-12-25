@@ -13,7 +13,7 @@
     "dependencies": {
         "@fsc/state": "*",
         "@fsc/types": "*",
-        "bootstrap": "^5.2.3",
+        "bootstrap": "^5.3.9",
         "hygen": "^6.2.11"
     },
     "devDependencies": {
