@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { Scorecard, Scores, WIN_SCORE } from '@fsc/types';
 import { getLeader } from '@fsc/state';
 import { Store } from '@ngrx/store';
@@ -10,6 +10,7 @@ import { nextPlayer } from 'app/store/players/players.actions';
     selector: 'fsc-play',
     standalone: false,
     templateUrl: './play.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrls: ['./play.component.scss'],
 })
 export class PlayComponent {

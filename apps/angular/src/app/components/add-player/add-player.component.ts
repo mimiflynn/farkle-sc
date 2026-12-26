@@ -1,9 +1,10 @@
-import { Component, EventEmitter, Input, Output } from '@angular/core';
+import { Component, EventEmitter, Input, Output, ChangeDetectionStrategy } from '@angular/core';
 
 @Component({
     selector: 'fsc-add-player',
     standalone: false,
     templateUrl: './add-player.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrls: ['./add-player.component.scss'],
 })
 export class AddPlayerComponent {
