@@ -26,12 +26,12 @@ farkle-sc/
 | Tool            | Version   | Purpose                        |
 | --------------- | --------- | ------------------------------ |
 | NPM Workspaces  | npm 7+    | Monorepo dependency management |
-| TypeScript      | ~5.9.3    | Language                       |
-| React           | ^19.0.0   | React app framework            |
-| Vite            | ^6.0.5    | React dev server & build       |
-| Vitest          | ^4.0.17   | React testing                  |
-| Angular         | ^21.1.0   | Angular app framework          |
-| NgRx Store      | ^21.0.1   | Angular state management       |
+| TypeScript      | ~6.0.3    | Language                       |
+| React           | ^19.3.1   | React app framework            |
+| Vite            | ^8.4.6    | React dev server & build       |
+| Vitest          | ^5.1.2    | React testing                  |
+| Angular         | ^22.3.4   | Angular app framework          |
+| NgRx Store      | ^22.0.1   | Angular state management       |
 | Karma + Jasmine | ~6.4/~5.4 | Angular testing                |
 | Bootstrap       | ^5.2.3    | CSS framework (both apps)      |
 | ESLint          | ^8.36.0   | Linting                        |

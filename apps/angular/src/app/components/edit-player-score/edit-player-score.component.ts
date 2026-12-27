@@ -6,6 +6,7 @@ import {
     ViewChild,
     ElementRef,
     OnChanges,
+    ChangeDetectionStrategy,
 } from '@angular/core';
 import { Player } from '@fsc/types';
 
@@ -13,6 +14,7 @@ import { Player } from '@fsc/types';
     selector: 'fsc-edit-player-score',
     standalone: false,
     templateUrl: './edit-player-score.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrls: ['./edit-player-score.component.scss'],
 })
 export class EditPlayerScoreComponent implements OnChanges {
