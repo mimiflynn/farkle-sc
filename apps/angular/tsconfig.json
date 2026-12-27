@@ -2,7 +2,6 @@
 {
     "compileOnSave": false,
     "compilerOptions": {
-        "baseUrl": "./",
         "outDir": "./dist/out-tsc",
         "forceConsistentCasingInFileNames": true,
         "strict": false,
@@ -22,7 +21,7 @@
         "paths": {
             "@fsc/state/*": ["../../packages/state/*"],
             "@fsc/types/*": ["../../packages/types/*"],
-            "app/*": ["src/app/*"]
+            "app/*": ["./src/app/*"]
         }
     },
     "include": ["src/**/*.ts", "../../packages/**/*.ts"],
