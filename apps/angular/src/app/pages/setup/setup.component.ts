@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { Router } from '@angular/router';
 import { DEFAULT_ON_BOARD_THRESHOLD } from '@fsc/types';
 import { Store } from '@ngrx/store';
@@ -10,6 +10,7 @@ import { addPlayer, editPlayer, removePlayer } from 'app/store/players/players.a
     selector: 'fsc-setup',
     standalone: false,
     templateUrl: './setup.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrls: ['./setup.component.scss'],
 })
 export class SetupComponent {

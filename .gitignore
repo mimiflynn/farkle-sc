@@ -21,3 +21,7 @@ node_modules
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# npm workspaces use only the root package-lock.json
+apps/*/package-lock.json
+packages/*/package-lock.json
