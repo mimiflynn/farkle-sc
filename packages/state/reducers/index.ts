@@ -1,4 +1,4 @@
-import { Scores, DEFAULT_ON_BOARD_THRESHOLD, WIN_SCORE } from '@fsc/types';
+import { DEFAULT_ON_BOARD_THRESHOLD, Scores, WIN_SCORE } from '@fsc/types';
 
 export interface addPlayerProps {
     players: string[];

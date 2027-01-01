@@ -1,8 +1,8 @@
 import { getLeader } from '@fsc/state';
 import { type Scores } from '@fsc/types';
+import { useState } from 'react';
 import { EditPlayerScore } from '../components/game/edit-player-score';
 import { PlayerScore } from '../components/game/player-score';
-import { useState } from 'react';
 
 interface PlayProps {
     players: string[];

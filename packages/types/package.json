@@ -5,7 +5,7 @@
     "type": "module",
     "dependencies": {},
     "scripts": {
-        "lint": "eslint --ext js,ts,tsx --fix",
+        "lint": "eslint . --fix",
         "typecheck": "tsc --project tsconfig.json --noEmit"
     },
     "browserslist": {

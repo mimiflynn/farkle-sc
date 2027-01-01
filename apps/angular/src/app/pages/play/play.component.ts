@@ -1,8 +1,8 @@
-import { Component, ChangeDetectionStrategy } from '@angular/core';
-import { Scorecard, Scores, WIN_SCORE } from '@fsc/types';
+import { ChangeDetectionStrategy, Component } from '@angular/core';
 import { getLeader } from '@fsc/state';
+import { Scorecard, Scores, WIN_SCORE } from '@fsc/types';
 import { Store } from '@ngrx/store';
-import { setScore, undoScore, setFinalRound, setGameOver } from 'app/store/game/game.actions';
+import { setFinalRound, setGameOver, setScore, undoScore } from 'app/store/game/game.actions';
 import { State, getWinner } from 'app/store/index';
 import { nextPlayer } from 'app/store/players/players.actions';
 

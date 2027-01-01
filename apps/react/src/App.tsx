@@ -1,6 +1,6 @@
-import { updateScores, undoLastScore, getWinner, initScorecards } from '@fsc/state';
-import { type Scores, DEFAULT_ON_BOARD_THRESHOLD, WIN_SCORE } from '@fsc/types';
-import { useState, useEffect, useCallback } from 'react';
+import { getWinner, initScorecards, undoLastScore, updateScores } from '@fsc/state';
+import { DEFAULT_ON_BOARD_THRESHOLD, type Scores, WIN_SCORE } from '@fsc/types';
+import { useCallback, useEffect, useState } from 'react';
 
 import { Modal } from './components/modal';
 import { Nav } from './components/nav';
