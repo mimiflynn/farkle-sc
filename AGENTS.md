@@ -34,7 +34,7 @@ farkle-sc/
 | NgRx Store      | ^22.0.1   | Angular state management       |
 | Karma + Jasmine | ~6.4/~5.4 | Angular testing                |
 | Bootstrap       | ^5.2.3    | CSS framework (both apps)      |
-| ESLint          | ^8.36.0   | Linting                        |
+| ESLint          | ^9.39.5   | Linting                        |
 | Prettier        | ^3.4.2    | Code formatting                |
 
 ## Setup

@@ -1,4 +1,4 @@
-import { Component, ChangeDetectionStrategy } from '@angular/core';
+import { ChangeDetectionStrategy, Component } from '@angular/core';
 import { Router } from '@angular/router';
 import { DEFAULT_ON_BOARD_THRESHOLD } from '@fsc/types';
 import { Store } from '@ngrx/store';

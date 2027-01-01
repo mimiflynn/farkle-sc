@@ -1,12 +1,12 @@
 import {
+    ChangeDetectionStrategy,
     Component,
+    ElementRef,
     EventEmitter,
     Input,
+    OnChanges,
     Output,
     ViewChild,
-    ElementRef,
-    OnChanges,
-    ChangeDetectionStrategy,
 } from '@angular/core';
 import { Player } from '@fsc/types';
 

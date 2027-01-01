@@ -1,8 +1,8 @@
 import { addPlayerReducer, editPlayerReducer, removePlayerReducer } from '@fsc/state';
 import { Players } from '@fsc/types';
+import { type BaseSyntheticEvent, useState } from 'react';
 import { AddPlayer } from '../components/setup/add-player';
 import { PlayerName } from '../components/setup/player';
-import { type BaseSyntheticEvent, useState } from 'react';
 
 interface SetupProps {
     setGamePlayers: (allPlayers: Players) => void;
