@@ -5,6 +5,18 @@ updates:
     schedule:
       interval: "weekly"
     open-pull-requests-limit: 5
+    ignore:
+      # karma-jasmine 5.1 (the last release; Karma is deprecated) only
+      # works with jasmine-core 4-5. Remove these once the Angular tests
+      # move from Karma to Vitest.
+      - dependency-name: "jasmine-core"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "@types/jasmine"
+        update-types: ["version-update:semver-major"]
+      # Angular 22 and typescript-eslint 8 need TypeScript < 6.1.
+      # Remove once both support TypeScript 7.
+      - dependency-name: "typescript"
+        update-types: ["version-update:semver-major"]
 
   - package-ecosystem: "github-actions"
     directories:
