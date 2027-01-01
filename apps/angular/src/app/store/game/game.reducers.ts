@@ -1,16 +1,16 @@
 // import { addPlayerReducer, editPlayerReducer, removePlayerReducer } from '@fsc/state';
-import { Scores, DEFAULT_ON_BOARD_THRESHOLD } from '@fsc/types';
+import { DEFAULT_ON_BOARD_THRESHOLD, Scores } from '@fsc/types';
 import { createReducer, on } from '@ngrx/store';
 import {
     initScores,
     reset,
-    setScore,
-    undoScore,
     setFinalRound,
     setGameOver,
     setOnBoardThreshold,
+    setScore,
+    undoScore,
 } from './game.actions';
-import { initScorecards, updateScores, undoLastScore } from './utils';
+import { initScorecards, undoLastScore, updateScores } from './utils';
 
 export interface GameState {
     scores: Scores;

@@ -1,8 +1,8 @@
+import { DEFAULT_ON_BOARD_THRESHOLD } from '@fsc/types';
 import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
-import { describe, it, expect, vi } from 'vitest';
+import { describe, expect, it, vi } from 'vitest';
 import { Setup } from './setup';
-import { DEFAULT_ON_BOARD_THRESHOLD } from '@fsc/types';
 
 describe('Setup', () => {
     const defaultProps = {

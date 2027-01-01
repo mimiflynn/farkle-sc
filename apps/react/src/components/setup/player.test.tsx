@@ -1,6 +1,6 @@
 import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
-import { describe, it, expect, vi } from 'vitest';
+import { describe, expect, it, vi } from 'vitest';
 import { PlayerName } from './player';
 
 describe('PlayerName', () => {
@@ -8,13 +8,7 @@ describe('PlayerName', () => {
         const handleEdit = vi.fn();
         const handleRemove = vi.fn();
 
-        render(
-            <PlayerName
-                player="Alice"
-                handleEdit={handleEdit}
-                handleRemove={handleRemove}
-            />
-        );
+        render(<PlayerName player="Alice" handleEdit={handleEdit} handleRemove={handleRemove} />);
 
         expect(screen.getByDisplayValue('Alice')).toBeInTheDocument();
     });
@@ -23,13 +17,7 @@ describe('PlayerName', () => {
         const handleEdit = vi.fn();
         const handleRemove = vi.fn();
 
-        render(
-            <PlayerName
-                player="Alice"
-                handleEdit={handleEdit}
-                handleRemove={handleRemove}
-            />
-        );
+        render(<PlayerName player="Alice" handleEdit={handleEdit} handleRemove={handleRemove} />);
 
         expect(screen.getByRole('button', { name: /edit/i })).toBeInTheDocument();
         expect(screen.getByRole('button', { name: /remove/i })).toBeInTheDocument();
@@ -40,13 +28,7 @@ describe('PlayerName', () => {
         const handleRemove = vi.fn();
         const user = userEvent.setup();
 
-        render(
-            <PlayerName
-                player="Alice"
-                handleEdit={handleEdit}
-                handleRemove={handleRemove}
-            />
-        );
+        render(<PlayerName player="Alice" handleEdit={handleEdit} handleRemove={handleRemove} />);
 
         const editButton = screen.getByRole('button', { name: /edit/i });
         await user.click(editButton);
@@ -59,13 +41,7 @@ describe('PlayerName', () => {
         const handleRemove = vi.fn();
         const user = userEvent.setup();
 
-        render(
-            <PlayerName
-                player="Alice"
-                handleEdit={handleEdit}
-                handleRemove={handleRemove}
-            />
-        );
+        render(<PlayerName player="Alice" handleEdit={handleEdit} handleRemove={handleRemove} />);
 
         const editButton = screen.getByRole('button', { name: /edit/i });
         await user.click(editButton);
@@ -85,13 +61,7 @@ describe('PlayerName', () => {
         const handleRemove = vi.fn();
         const user = userEvent.setup();
 
-        render(
-            <PlayerName
-                player="Alice"
-                handleEdit={handleEdit}
-                handleRemove={handleRemove}
-            />
-        );
+        render(<PlayerName player="Alice" handleEdit={handleEdit} handleRemove={handleRemove} />);
 
         const removeButton = screen.getByRole('button', { name: /remove/i });
         await user.click(removeButton);
